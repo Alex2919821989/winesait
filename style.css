@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+body {scroll-behavior:smooth; background:#111; color:#fff;}
+.hidden {display:none;}
+section {padding:80px 20px; position:relative; text-align:center;}
+h2 {margin-bottom:30px; font-size:2em;}
+.overlay {position:absolute; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.6); z-index:1;}
+
+/* Навигация */
+nav {position:fixed; top:0; width:100%; background:rgba(0,0,0,0.7); z-index:10; padding:10px 20px;}
+.nav-container {display:flex; justify-content:space-between; align-items:center;}
+.nav-logo {font-size:1.5em; font-weight:700; color:#fff; text-decoration:none;}
+.nav-menu {list-style:none; display:flex; gap:15px;}
+.nav-menu li a, .btn-small {color:#fff; text-decoration:none; padding:8px 15px; border-radius:50px; transition:0.3s; cursor:pointer; background:rgba(255,255,255,0.1);}
+.nav-menu li a:hover, .btn-small:hover {background:rgba(255,255,255,0.3);}
+
+/* Фоны */
+.anime-bg {background:url('https://wallpaperaccess.com/full/375890.jpg') center/cover no-repeat; min-height:100vh; display:flex; justify-content:center; align-items:center;}
+.anime-bg2 {background:url('https://wallpaperaccess.com/full/1463438.jpg') center/cover no-repeat; min-height:100vh; display:flex; justify-content:center; align-items:center;}
+
+/* Формы */
+.auth-content {position:relative; z-index:2; background:rgba(0,0,0,0.5); padding:40px; border-radius:20px; max-width:400px; width:90%;}
+.auth-toggle {display:flex; justify-content:center; margin-bottom:20px;}
+.toggle-btn {flex:1; padding:12px; margin:0 5px; border:none; border-radius:50px; cursor:pointer; font-weight:600; color:#fff; transition:0.3s; background:rgba(255,255,255,0.1);}
+.toggle-btn.active {background:linear-gradient(90deg,#ff8b75,#ff3b2e);}
+.toggle-btn:hover:not(.active){background:rgba(255,255,255,0.2);}
+.auth-form {display:flex; flex-direction:column;}
+.form-group {position:relative; margin-bottom:20px;}
+.form-group input {width:100%; padding:12px 12px 12px 12px; border:none; border-radius:10px; background:rgba(255,255,255,0.1); color:#fff;}
+.form-group label {position:absolute; top:12px; left:12px; pointer-events:none; transition:0.3s; color:#ccc;}
+.form-group input:focus + label, .form-group input:not(:placeholder-shown) + label {top:-10px; left:10px; font-size:0.8em; color:#ff6f61; background:#111; padding:0 5px; border-radius:5px;}
+.btn {margin:5px; padding:12px 25px; border-radius:50px; border:none; font-weight:600; cursor:pointer; background:linear-gradient(90deg,#ff6f61,#ff3b2e); transition:0.3s; color:#fff;}
+.btn:hover {transform:scale(1.05); box-shadow:0 5px 15px rgba(255,111,97,0.5);}
+.auth-message {margin-top:10px; font-weight:600;}
+
+/* Основной контент */
+.main-content {position:relative; z-index:2; background:rgba(0,0,0,0.5); padding:40px; border-radius:20px; max-width:800px; margin:auto;}
+.avatar {border-radius:50%; width:100px; margin-bottom:15px;}
+.main-buttons {margin-top:20px;}
+
+/* Проекты */
+.projects-container {display:flex; flex-wrap:wrap; justify-content:center; gap:20px;}
+.project-card {background:rgba(0,0,0,0.5); padding:20px; border-radius:15px; width:250px; transition:0.3s;}
+.project-card:hover {transform:translateY(-5px); box-shadow:0 10px 25px rgba(255,111,97,0.5);}
+
+/* Отзывы */
+.review-card {background:rgba(0,0,0,0.5); padding:15px; margin:10px auto; border-radius:10px; max-width:500px; font-style:italic;}
+
+/* Контакты */
+.contacts-section p {margin:5px 0;}
+
+/* Footer */
+footer {padding:20px; text-align:center; background:rgba(0,0,0,0.7);}

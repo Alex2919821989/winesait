@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreelanceHub — Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Навигация -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#main-section" class="nav-logo">FreelanceHub</a>
+      <ul class="nav-menu">
+        <li><a href="#projects-section">Проекты</a></li>
+        <li><a href="#reviews-section">Отзывы</a></li>
+        <li><a href="#contacts-section">Контакты</a></li>
+        <li><button id="theme-toggle" class="btn-small">Тема</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Auth Section -->
+  <section id="auth-section" class="auth-section anime-bg">
+    <div class="overlay"></div>
+    <div class="auth-content">
+      <div class="auth-toggle">
+        <button id="show-register" class="toggle-btn active">Регистрация</button>
+        <button id="show-login" class="toggle-btn">Авторизация</button>
+      </div>
+
+      <!-- Registration Form -->
+      <form id="register-form" class="auth-form">
+        <div class="form-group">
+          <input type="text" id="reg-username" placeholder="Имя пользователя" required>
+          <label for="reg-username">Имя пользователя</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="reg-email" placeholder="Email" required>
+          <label for="reg-email">Email</label>
+        </div>
+        <div class="form-group">
+          <input type="password" id="reg-password" placeholder="Пароль" required>
+          <label for="reg-password">Пароль</label>
+        </div>
+        <button type="submit" class="btn">Зарегистрироваться</button>
+      </form>
+
+      <!-- Login Form -->
+      <form id="login-form" class="auth-form hidden">
+        <div class="form-group">
+          <input type="text" id="login-username" placeholder="Имя пользователя" required>
+          <label for="login-username">Имя пользователя</label>
+        </div>
+        <div class="form-group">
+          <input type="password" id="login-password" placeholder="Пароль" required>
+          <label for="login-password">Пароль</label>
+        </div>
+        <button type="submit" class="btn">Войти</button>
+      </form>
+
+      <!-- Сообщения -->
+      <p id="auth-message" class="auth-message"></p>
+
+      <!-- Сброс данных -->
+      <button id="reset-data" class="btn" style="margin-top:10px; background:linear-gradient(90deg,#ff3b2e,#ff8b75);">Сбросить данные</button>
+    </div>
+  </section>
+
+  <!-- Main Section -->
+  <section id="main-section" class="main-section anime-bg2 hidden">
+    <div class="overlay"></div>
+    <div class="main-content">
+      <div class="user-header">
+        <img src="https://i.pravatar.cc/100" alt="Avatar" id="user-avatar" class="avatar">
+        <h1 id="welcome-message">Добро пожаловать на FreelanceHub!</h1>
+        <p>Теперь вы зарегистрированы и можете исследовать платформу.</p>
+        <div class="main-buttons">
+          <button class="btn" onclick="alert('Начнем проект!')">Начать проект</button>
+          <button class="btn" onclick="alert('Мой профиль')">Мой профиль</button>
+          <button class="btn" onclick="alert('Настройки')">Настройки</button>
+          <button class="btn" id="logout-btn">Выйти</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Остальные секции -->
+  <section id="projects-section" class="projects-section hidden">
+    <h2>Мои проекты</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Проект 1</h3>
+        <p>Описание проекта. Демонстрация возможностей.</p>
+        <button class="btn" onclick="alert('Открыт проект 1')">Открыть</button>
+      </div>
+      <div class="project-card">
+        <h3>Проект 2</h3>
+        <p>Описание проекта. Демонстрация возможностей.</p>
+        <button class="btn" onclick="alert('Открыт проект 2')">Открыть</button>
+      </div>
+      <div class="project-card">
+        <h3>Проект 3</h3>
+        <p>Описание проекта. Демонстрация возможностей.</p>
+        <button class="btn" onclick="alert('Открыт проект 3')">Открыть</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews-section" class="reviews-section hidden">
+    <h2>Отзывы</h2>
+    <div class="review-card">
+      <p>"Отличный разработчик, рекомендую!"</p>
+      <span>- Клиент 1</span>
+    </div>
+    <div class="review-card">
+      <p>"Проект выполнен быстро и качественно."</p>
+      <span>- Клиент 2</span>
+    </div>
+  </section>
+
+  <section id="contacts-section" class="contacts-section hidden">
+    <h2>Контакты</h2>
+    <p>Email: example@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 FreelanceHub. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
